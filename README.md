@@ -1,3 +1,5 @@
+Fork from original ( https://github.com/yandorazhang/GENESIS/tree/master/examples )
+
 GENESIS: GENetic Effect-Size distribution Inference from Summary-level data
 ====
   
